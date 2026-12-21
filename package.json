@@ -1,0 +1,33 @@
+{
+  "name": "lab-buffer-calc",
+  "version": "1.0.0",
+  "description": "Zero-dependency molecular biology CLI and ESM library for RPM <-> RCF (x g) centrifuge conversion and standard lab buffer scaling.",
+  "type": "module",
+  "license": "MIT",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "lab-calc": "./bin/lab-calc.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/test.mjs"
+  },
+  "keywords": [
+    "centrifuge",
+    "rcf",
+    "rpm",
+    "buffer",
+    "pbs",
+    "tbs",
+    "towbin",
+    "tae",
+    "tbe",
+    "ripa",
+    "molecular-biology"
+  ]
+}
